@@ -1,0 +1,5 @@
+name: SimplePlayerRecording
+version: '0.0.0'
+main: simplexity.simpleplayerrecordings.SimplePlayerRecordings
+api-version: '1.21'
+authors: [ Rhythmic ]
